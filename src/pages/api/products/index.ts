@@ -1,4 +1,4 @@
-import prisma from '../../lib/prisma'
+import prisma from '../../../lib/prisma'
 import type { NextApiRequest, NextApiResponse } from 'next'
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
@@ -18,7 +18,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         description: 'Perfect for small celebrations',
         priceNg: 25000,
         available: true,
-        images: [{ url: 'https://images.unsplash.com/photo-1548736958-9a8aa2f803bb?w=800&q=80' }]
+        images: [{ url: 'https://images.unsplash.com/photo-1548736958-9a8aa2f803bb?w=600&q=60' }]
       }
     ]
     res.status(200).json({ products: sample })
